@@ -21,7 +21,7 @@ Reproducibility materials for a county-level ecological dermatology workforce st
 
 ## Melanoma mortality analysis
 
-The manuscript figure reports a 99th-percentile-filtered association between county dermatologist density and melanoma mortality (Pearson r approximately -0.24; p < 0.001). The workbook contains 581 counties with usable paired dermatologist-density and melanoma-mortality values; suppressed/unavailable values are treated as missing, not zero. The separately reported incidence correlation is exploratory and is not included in the manuscript.
+The manuscript figure reports a 99th-percentile-filtered association between county dermatologist density and melanoma mortality (Pearson r approximately -0.24; p < 0.001). The workbook contains 581 counties with usable paired dermatologist-density and melanoma-mortality values; suppressed/unavailable values are treated as missing, not zero. The exploratory incidence correlation is reported in the manuscript text for transparency (2,245 counties after 99th-percentile dermatologist-density filtering; Pearson r = 0.04, p = 0.073). It did not reach statistical significance and is not presented as a separate figure.
 
 Run `python scripts/validate_melanoma_mortality.py` to recompute the mortality correlation from the frozen workbook. This script calculates the 99th-percentile dermatologist-density threshold among complete mortality/density cases, retaining 575 of 581 paired counties. Independently checked against the supplied workbook: Pearson r = -0.236519, p = 9.42e-09. The script has not been executed through GitHub Actions.
 
