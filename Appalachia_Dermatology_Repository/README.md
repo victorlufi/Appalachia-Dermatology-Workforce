@@ -2,6 +2,24 @@
 
 Reproducibility materials for a county-level ecological dermatology workforce study. **This repository is a documented research archive, not a fully independent end-to-end replication pipeline.** The original exploratory notebook includes local Windows paths, iterative calculations and references to ARC classification files not supplied separately. The frozen master workbook is the reference dataset for the manuscript.
 
+## ADR corrected analysis (December 2026)
+
+The revised Brief Report supersedes the historical workforce summaries in the frozen workbook and archived release. Restrict analyses to the 50 states and DC and finite positive matched population estimates. Of 3,235 records, exclude 91 territorial records and 10 unmatched domestic records (9 Connecticut, 1 Nevada), representing approximately 538 allocated dermatologists. The eligible sample is 3,134 records (423 Appalachian, 2,711 non-Appalachian), with approximately 24,820 allocated dermatologists and 340,760,482 residents. These are eligible-county estimates, not complete national coverage.
+
+| Measure | Corrected result |
+|---|---|
+| Appalachian density | 4.7943 |
+| Non-Appalachian density | 7.4954 |
+| Eligible US density | 7.2837 |
+| Rate ratio (approximate Poisson 95% CI) | 0.6396 (0.6046–0.6766) |
+| Zero dermatologist counties | 186/423 vs 1311/2711 |
+| Residents in zero dermatologist counties | 16.0958% vs 6.9879% |
+| Filtered mortality correlation | n=575, r=-0.236519, p=9.420531e-09 |
+| Filtered incidence correlation | n=2245, r=0.037879, p=0.07274545 |
+| Mean mortality/incidence ratio | 0.111357 (n=73) vs 0.099404 (n=505), Welch p=0.049850 |
+
+Densities are per 100,000 residents. All five subregional estimates and both filtered/unfiltered correlations are unchanged. Mortality is missing in 2,553/3,134 eligible records. The ratio comparison is exploratory and sensitive to exclusions. The original workbook and Zenodo v1.0.1 remain unchanged. The values above are from the author's corrected notebook run; the legacy validator is not a validator of the revised geographic eligibility analysis.
+
 ## Contents
 - `data/Appalachia_Master_Analysis_Dataset.xlsx`: frozen analytic county-level data and summary worksheets.
 - `data/zip_dermatologist_counts.csv`: original aggregated ZIP-level dermatologist counts (25,392 across 5,029 ZIPs).
