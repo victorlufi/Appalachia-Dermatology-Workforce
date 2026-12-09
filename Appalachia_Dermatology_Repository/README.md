@@ -20,6 +20,8 @@ The revised Brief Report supersedes the historical workforce summaries in the fr
 
 Densities are per 100,000 residents. All five subregional estimates and both filtered/unfiltered correlations are unchanged. Mortality is missing in 2,553/3,134 eligible records. The ratio comparison is exploratory and sensitive to exclusions. The original workbook and Zenodo v1.0.1 remain unchanged. The values above are from the author's corrected notebook run; the legacy validator is not a validator of the revised geographic eligibility analysis.
 
+To reproduce the revised analysis and Figure 1, open `notebooks/ADR_Final_Corrected_Analysis.ipynb` and run all cells from the project directory or notebooks directory. `notebooks/ADR_Final_Figures.ipynb` preserves the earlier plotting code; its Figure 1 is superseded, but its Figure 2 remains applicable. Both notebooks use repository-relative data discovery and have stored outputs cleared. They have not been rerun after path adaptation.
+
 ## Contents
 - `data/Appalachia_Master_Analysis_Dataset.xlsx`: frozen analytic county-level data and summary worksheets.
 - `data/zip_dermatologist_counts.csv`: original aggregated ZIP-level dermatologist counts (25,392 across 5,029 ZIPs).
